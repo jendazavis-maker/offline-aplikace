@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kávová Aplikace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#6f4e37">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Záznam kávy ☕</h1>
+        </header>
+        <main>
+            <div class="form-group">
+                <label for="user-select">Kdo pije?</label>
+                <select id="user-select">
+                    <option value="" disabled selected>Vyberte uživatele...</option>
+                    <option value="1">Jan Novák</option>
+                    <option value="2">Petr Svoboda</option>
+                    <option value="3">Anna Dvořáková</option>
+                </select>
+            </div>
+            <div id="drinks-container" class="drinks-list"></div>
+            <button id="btn-submit" class="btn-primary" disabled>Odeslat</button>
+            <div id="status-message"></div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
